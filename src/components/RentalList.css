@@ -1,0 +1,153 @@
+.rental-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.rental-list-container h2 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.rental-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.rental-table thead {
+  background-color: #3498db;
+  color: white;
+}
+
+.rental-table th {
+  padding: 15px 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #2980b9;
+}
+
+.rental-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #ecf0f1;
+  font-size: 0.9rem;
+  color: #34495e;
+}
+
+.rental-table tbody tr:hover {
+  background-color: #f8f9fa;
+  transition: background-color 0.2s ease;
+}
+
+.rental-table tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.rental-table tbody tr:nth-child(even):hover {
+  background-color: #e9ecef;
+}
+
+.error-message {
+  background-color: #e74c3c;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.approve-btn {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-right: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.approve-btn:hover:not(:disabled) {
+  background-color: #229954;
+}
+
+.reject-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.reject-btn:hover:not(:disabled) {
+  background-color: #c0392b;
+}
+
+.approve-btn:disabled,
+.reject-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rental-list-container p {
+  text-align: center;
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .rental-list-container {
+    padding: 10px;
+  }
+
+  .rental-list-container h2 {
+    font-size: 2rem;
+  }
+
+  .rental-table {
+    font-size: 0.8rem;
+  }
+
+  .rental-table th,
+  .rental-table td {
+    padding: 10px 8px;
+  }
+
+  .approve-btn,
+  .reject-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .rental-table {
+    font-size: 0.75rem;
+  }
+
+  .rental-table th,
+  .rental-table td {
+    padding: 8px 6px;
+  }
+}

@@ -1,0 +1,15 @@
+com\vehicle\rental\dto\VehicleDTO.class
+com\vehicle\rental\dto\RentalDTO.class
+com\vehicle\rental\entity\Rental.class
+com\vehicle\rental\controller\RentalController.class
+com\vehicle\rental\repository\RentalRepository.class
+com\vehicle\rental\repository\VehicleRepository.class
+com\vehicle\rental\entity\RentalStatus.class
+com\vehicle\rental\service\VehicleService.class
+com\vehicle\rental\VehicleRentalApplication.class
+com\vehicle\rental\config\DataInitializer.class
+com\vehicle\rental\controller\VehicleController.class
+com\vehicle\rental\entity\Vehicle.class
+com\vehicle\rental\service\RentalService.class
+com\vehicle\rental\entity\VehicleStatus.class
+com\vehicle\rental\entity\VehicleType.class
